@@ -1,0 +1,56 @@
+@font-face {
+    font-family: 'bubles';
+    src: url('../fonts/RubikWetPaint-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: url('../images/bg.png') center/cover no-repeat;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+.title {
+    font-family: 'bubles', sans-serif;
+    font-size: 36px;
+    color: white;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.subtitle {
+    font-family: 'bubles', sans-serif;
+    font-size: 24px;
+    color: white;
+    margin-bottom: 50px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.pumpkin {
+    position: absolute;
+    opacity: 0.1;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.pumpkin:hover {
+    transform: scale(1.1);
+}
+
+#counter {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    color: white;
+    font-size: 18px;
+    font-family: 'bubles', sans-serif !important;;
+    text-shadow: 1px 1px 2px black;
+    z-index: 1000;
+}
